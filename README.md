@@ -11,7 +11,7 @@ Machine Learning Engineer building production systems.
 ## Tech Stack
 Python ● scikit-learn ● Prophet ● Streamlit ● Pandas ● Numpy
 
-Reach me: profosuns@gmail.com
+Reach me: ayomikunosunseyi@gmail.com
 
 <!--
 **Prof-Osuns/Prof-Osuns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
