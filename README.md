@@ -1,4 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ayomikun 👋
+
+Machine Learning Engineer building production systems.
+
+## Live Projects
+
+- **[Customer Churn Predictor](https://github.com/Prof-Osuns/customer-churn-predictor)**
+- **[Naira Exchange Rate Forecaster](https://github.com/Prof-Osuns/naira-exchange-rate-predictor)**
+- **[House Price Predictor](https://github.com/Prof-Osuns/house-price-predictor)**
+
+## Tech Stack
+Python ● scikit-learn ● Prophet ● Streamlit ● Pandas ● Numpy
+
+Reach me: profosuns@gmail.com
 
 <!--
 **Prof-Osuns/Prof-Osuns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
